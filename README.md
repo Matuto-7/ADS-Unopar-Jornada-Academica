@@ -15,18 +15,12 @@ Aqui organizo anotações, exercícios, exemplos de código e projetos desenvolv
 
 A graduação está organizada neste repositório em 12 áreas de estudo:
 
-1. [Projeto Integrado Síntese - ADS](disciplinas/projeto-integrado-sintese-ads/)
-2. [Algoritmos e Programação Estruturada](disciplinas/algoritmos-e-programacao-estruturada/)
-3. [Lógica e Matemática Computacional](disciplinas/logica-e-matematica-computacional/)
-4. [Linguagem de Programação](disciplinas/linguagem-de-programacao/)
-5. [Análise e Modelagem de Sistemas](disciplinas/analise-e-modelagem-de-sistemas/)
-6. [Engenharia de Software](disciplinas/engenharia-de-software/)
-7. [Interface e Usabilidade](disciplinas/interface-e-usabilidade/)
-8. [Segurança e Auditoria de Sistemas](disciplinas/seguranca-e-auditoria-de-sistemas/)
-9. [Arquitetura e Organização de Computadores](disciplinas/arquitetura-e-organizacao-de-computadores/)
-10. [Fundamentos da Inteligência Artificial Aplicada](disciplinas/fundamentos-da-inteligencia-artificial-aplicada/)
-11. [Redes de Computadores](disciplinas/redes-de-computadores/)
-12. [Projeto de Software](disciplinas/projeto-de-software/)
+| | | |
+|:---:|:---:|:---:|
+| **01** · [Projeto Integrado Síntese - ADS](disciplinas/projeto-integrado-sintese-ads/) | **02** · [Algoritmos e Programação Estruturada](disciplinas/algoritmos-e-programacao-estruturada/) | **03** · [Lógica e Matemática Computacional](disciplinas/logica-e-matematica-computacional/) |
+| **04** · [Linguagem de Programação](disciplinas/linguagem-de-programacao/) | **05** · [Análise e Modelagem de Sistemas](disciplinas/analise-e-modelagem-de-sistemas/) | **06** · [Engenharia de Software](disciplinas/engenharia-de-software/) |
+| **07** · [Interface e Usabilidade](disciplinas/interface-e-usabilidade/) | **08** · [Segurança e Auditoria de Sistemas](disciplinas/seguranca-e-auditoria-de-sistemas/) | **09** · [Arquitetura e Organização de Computadores](disciplinas/arquitetura-e-organizacao-de-computadores/) |
+| **10** · [Fundamentos da Inteligência Artificial Aplicada](disciplinas/fundamentos-da-inteligencia-artificial-aplicada/) | **11** · [Redes de Computadores](disciplinas/redes-de-computadores/) | **12** · [Projeto de Software](disciplinas/projeto-de-software/) |
 
 ## Como organizo os estudos
 
