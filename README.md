@@ -44,7 +44,7 @@ Entre as linguagens e ferramentas presentes nos meus estudos estão **Python, C,
 
 ## Objetivo
 
-Construir uma documentação organizada e honesta da minha formação, reforçando a prática, a consistência e o aprendizado contínuo.
+Construir uma documentação organizada, reforçando a prática, a consistência e o aprendizado contínuo.
 
 ---
 
