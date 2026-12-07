@@ -2,40 +2,45 @@
 
 Repositório dedicado a documentar minha evolução durante a graduação em **Análise e Desenvolvimento de Sistemas (ADS) na Unopar**.
 
-Aqui organizo anotações, exercícios, exemplos de código e pequenos projetos desenvolvidos ao longo dos estudos. O objetivo é manter um histórico claro do meu aprendizado, registrar dificuldades e acompanhar minha evolução técnica.
+Aqui organizo anotações, exercícios, exemplos de código e projetos desenvolvidos ao longo das disciplinas. O objetivo é manter um histórico claro do meu aprendizado e acompanhar minha evolução técnica.
 
 ## Sobre esta jornada
 
 - **Curso:** Análise e Desenvolvimento de Sistemas
 - **Instituição:** Unopar
 - **Início da graduação:** janeiro de 2026
-- **Foco de desenvolvimento:** programação, desenvolvimento de software, fundamentos de sistemas e segurança da informação
+- **Focos de estudo:** programação, desenvolvimento de software, sistemas, redes e segurança da informação
 
-## Organização do repositório
+## Disciplinas
 
-| Diretório | Conteúdo |
-| --- | --- |
-| [programacao/](programacao/) | Estudos de linguagens de programação e lógica |
-| [estrutura-de-dados/](estrutura-de-dados/) | Estruturas de dados, exercícios e implementações |
-| [engenharia-de-software/](engenharia-de-software/) | Processos, requisitos, análise e modelagem |
-| [arquitetura-de-software/](arquitetura-de-software/) | Conceitos, estilos e padrões arquiteturais |
-| [redes-e-sistemas/](redes-e-sistemas/) | Fundamentos de redes, sistemas operacionais e Linux |
-| [seguranca-da-informacao/](seguranca-da-informacao/) | Fundamentos de segurança, práticas e referências |
-| [projetos/](projetos/) | Projetos acadêmicos e exercícios integradores |
+A graduação está organizada neste repositório em 12 áreas de estudo:
 
-## Como registro os estudos
+1. [Projeto Integrado Síntese - ADS](disciplinas/projeto-integrado-sintese-ads/)
+2. [Algoritmos e Programação Estruturada](disciplinas/algoritmos-e-programacao-estruturada/)
+3. [Lógica e Matemática Computacional](disciplinas/logica-e-matematica-computacional/)
+4. [Linguagem de Programação](disciplinas/linguagem-de-programacao/)
+5. [Análise e Modelagem de Sistemas](disciplinas/analise-e-modelagem-de-sistemas/)
+6. [Engenharia de Software](disciplinas/engenharia-de-software/)
+7. [Interface e Usabilidade](disciplinas/interface-e-usabilidade/)
+8. [Segurança e Auditoria de Sistemas](disciplinas/seguranca-e-auditoria-de-sistemas/)
+9. [Arquitetura e Organização de Computadores](disciplinas/arquitetura-e-organizacao-de-computadores/)
+10. [Fundamentos da Inteligência Artificial Aplicada](disciplinas/fundamentos-da-inteligencia-artificial-aplicada/)
+11. [Redes de Computadores](disciplinas/redes-de-computadores/)
+12. [Projeto de Software](disciplinas/projeto-de-software/)
 
-Cada matéria pode conter:
+## Como organizo os estudos
+
+Cada disciplina pode conter:
 - **Anotações:** resumos e explicações com minhas próprias palavras.
-- **Exercícios:** problemas resolvidos durante as aulas e revisões.
-- **Código:** exemplos pequenos para praticar os conceitos.
-- **Projetos:** aplicações desenvolvidas para consolidar o aprendizado.
+- **Exercícios:** atividades e problemas resolvidos.
+- **Código:** exemplos para praticar os conceitos.
+- **Projetos:** trabalhos e aplicações desenvolvidos durante a graduação.
 
-Os materiais serão adicionados gradualmente, conforme eu avançar nas disciplinas. Nem todo conteúdo representa domínio profissional: este repositório registra meu processo de aprendizagem.
+Os materiais serão adicionados gradualmente, conforme eu avançar nos estudos. Este repositório registra meu processo de aprendizagem.
 
-## Tecnologias estudadas
+## Tecnologias e ferramentas
 
-As linguagens e ferramentas são registradas conforme aparecem nas atividades e práticas. Entre os estudos atuais estão **Python, C, Linux, Git e GitHub**.
+Entre as linguagens e ferramentas presentes nos meus estudos estão **Python, C, Linux, Git e GitHub**. Outras tecnologias serão documentadas conforme forem utilizadas nas disciplinas e atividades.
 
 ## Objetivo
 
