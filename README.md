@@ -20,7 +20,11 @@ A graduação está organizada neste repositório em 12 áreas de estudo:
 | **01** · [Projeto Integrado Síntese - ADS](disciplinas/projeto-integrado-sintese-ads/) | **02** · [Algoritmos e Programação Estruturada](disciplinas/algoritmos-e-programacao-estruturada/) | **03** · [Lógica e Matemática Computacional](disciplinas/logica-e-matematica-computacional/) |
 | **04** · [Linguagem de Programação](disciplinas/linguagem-de-programacao/) | **05** · [Análise e Modelagem de Sistemas](disciplinas/analise-e-modelagem-de-sistemas/) | **06** · [Engenharia de Software](disciplinas/engenharia-de-software/) |
 | **07** · [Interface e Usabilidade](disciplinas/interface-e-usabilidade/) | **08** · [Segurança e Auditoria de Sistemas](disciplinas/seguranca-e-auditoria-de-sistemas/) | **09** · [Arquitetura e Organização de Computadores](disciplinas/arquitetura-e-organizacao-de-computadores/) |
-| **10** · [Fundamentos da Inteligência Artificial Aplicada](disciplinas/fundamentos-da-inteligencia-artificial-aplicada/) | **11** · [Redes de Computadores](disciplinas/redes-de-computadores/) | **12** · [Projeto de Software](disciplinas/projeto-de-software/) |
+| **10** · [Fundamentos da Inteligência Artificial Aplicada](disciplinas/fundamentos-da-inteligencia-artificial-aplicada/) | **11** · [Redes de Computadores](disciplinas/redes-de-computadores/) | **12** · Projeto de Software — [Unidade 1: Fundamentos de Projeto de Software](unidades/01-fundamentos-de-projeto-de-software/) |
+
+## Unidades
+
+Cada disciplina é composta por quatro unidades, e cada unidade por cinco aulas. A unidade documentada até agora é [01 — Fundamentos de Projeto de Software](unidades/01-fundamentos-de-projeto-de-software/). As demais serão registradas quando seus nomes forem definidos.
 
 ## Como organizo os estudos
 
