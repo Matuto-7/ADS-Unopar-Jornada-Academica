@@ -24,7 +24,7 @@ A graduação está organizada neste repositório em 12 áreas de estudo:
 
 ## Unidades
 
-Cada disciplina é composta por quatro unidades, e cada unidade por cinco aulas. Em [Projeto de Software](disciplinas/projeto-de-software/), a [Unidade 1 — Fundamentos de Projeto de Software](disciplinas/projeto-de-software/unidade-1/) já está documentada. As demais serão preenchidas quando seus nomes e conteúdos forem informados.
+Cada disciplina é composta por quatro unidades, e cada unidade por cinco aulas. Em [Projeto de Software](disciplinas/projeto-de-software/), a [Unidade 1 — Fundamentos de Projeto de Software](disciplinas/projeto-de-software/unidade-1/) e a [Unidade 2 — Metodologias em Gestão de Projeto de Software](disciplinas/projeto-de-software/unidade-2/) estão concluídas e documentadas. As Unidades 3 e 4 serão documentadas quando seus nomes e conteúdos forem informados.
 
 ## Como organizo os estudos
 
